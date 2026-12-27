@@ -1,10 +1,12 @@
-# Фотографии раздела «Наши направления»
+# Фотографии направлений
 
-Все изображения — иллюстративные фотографии, не портфолио ООО «Брусница». Источник: Pexels. Лицензия: https://www.pexels.com/license/ (разрешено бесплатное использование на коммерческом сайте и изменение). На сайте применены кадрирование и мягкая цветокоррекция средствами CSS.
+Лицензированные иллюстративные фотографии Pexels, не заявленные как портфолио компании. Кадрирование выполняется средствами CSS.
 
-- assets/services/house-frame.jpg — D Goug: https://www.pexels.com/photo/new-house-under-construction-on-a-clear-day-40496808/
-- assets/services/roof-tiles.jpg — Clément Proust: https://www.pexels.com/photo/roofer-working-on-new-house-roof-installation-31771166/
-- assets/services/facade.jpg — Mukhtar Shuaib Mukhtar: https://www.pexels.com/photo/construction-worker-on-scaffolding-in-abuja-37352217/
-- assets/services/rough-finishing.jpg — Francesco Ungaro: https://www.pexels.com/photo/major-home-renovation-15798781/
-- assets/services/finish-tiling.jpg — Sergei Starostin: https://www.pexels.com/photo/construction-worker-laying-tile-in-renovation-project-29181494/
-- assets/services/apartment.jpg — Mateusz Pielech: https://www.pexels.com/photo/minimalist-living-room-interior-with-natural-light-33054903/
+Лицензия: https://www.pexels.com/license/
+
+- house-timber.jpg — https://www.pexels.com/photo/wooden-construction-of-a-house-8830259/
+- roof-detail.jpg — https://www.pexels.com/photo/close-up-of-mediterranean-terracotta-roof-tiles-38994761/
+- facade-stone.jpg — https://www.pexels.com/photo/modern-apartment-building-facade-with-windows-30020797/
+- rough-interior.jpg — https://www.pexels.com/photo/unfinished-concrete-building-corridor-29278168/
+- finish-hall.jpg — https://www.pexels.com/photo/hallway-of-a-bright-interior-19899087/
+- apartment-warm.jpg — https://www.pexels.com/photo/couch-in-apartment-interior-design-8092165/
